@@ -1,0 +1,6 @@
+{
+  "name": "IPL 2027 – The Ultimate Auction Arena",
+  "description": "Real-time human-vs-human multiplayer IPL 2027 cricket player auction arena with 282 shortlisted players, live synchronized bidding, franchise purse management, and host auctioneer controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
